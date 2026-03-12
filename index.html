@@ -144,16 +144,17 @@ og prestere sterkt på prøver og eksamen.
 
 <h2 class="text-4xl font-bold mb-6">Reserver en plass</h2>
 
-<p class="mb-10 opacity-80">Send en forespørsel eller kontakt oss på Instagram.</p>
+<p class="mb-10 opacity-80">Send en forespørsel via skjema. Du får deretter en Vipps-lenke hvis du blir godkjent.</p>
 
 <div class="max-w-md mx-auto card p-8 rounded-2xl">
 
-<form>
-<input class="w-full p-3 rounded-lg text-black mb-4" placeholder="Navn" />
-<input class="w-full p-3 rounded-lg text-black mb-4" placeholder="Email" />
-<input class="w-full p-3 rounded-lg text-black mb-6" placeholder="Adresse" />
+<form name="interest-form" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="interest-form">
+<input class="w-full p-3 rounded-lg text-black mb-4" type="text" name="name" placeholder="Navn" required />
+<input class="w-full p-3 rounded-lg text-black mb-4" type="email" name="email" placeholder="Email" required />
+<input class="w-full p-3 rounded-lg text-black mb-6" type="text" name="address" placeholder="Adresse" />
 
-<button class="w-full gradient py-3 rounded-xl font-semibold">Send forespørsel</button>
+<button class="w-full gradient py-3 rounded-xl font-semibold" type="submit">Send forespørsel</button>
 
 </form>
 
